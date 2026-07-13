@@ -1,0 +1,30 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.js.deps
+*.js.map
+*.js.tar.gz
+*.g.dart
+*.freezed.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+.pub-cache/
+
+# Env
+.env
+.env.local
+*.env
+
+# Supabase
+supabase/.temp
